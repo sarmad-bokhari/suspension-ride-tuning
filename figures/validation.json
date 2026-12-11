@@ -1,0 +1,27 @@
+{
+  "natural_frequencies_Hz": [
+    1.2383,
+    11.8098
+  ],
+  "hand_calculation_Hz": [
+    1.239,
+    11.8032
+  ],
+  "rms_check_class_C_80kmh": {
+    "body_acc": {
+      "time_domain": 1.56262,
+      "frequency_domain": 1.56061,
+      "diff_pct": 0.13
+    },
+    "travel": {
+      "time_domain": 0.01132,
+      "frequency_domain": 0.01128,
+      "diff_pct": 0.41
+    },
+    "tyre_force": {
+      "time_domain": 840.89485,
+      "frequency_domain": 841.34627,
+      "diff_pct": -0.05
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "road": "C (average)",
+  "speed_kmh": 80.0,
+  "travel_limit_mm": 25.0,
+  "min_body_freq_Hz": 1.0,
+  "softest_spring_N_per_m": 13000.0,
+  "baseline": {
+    "ks_N_per_m": 20000.0,
+    "cs_Ns_per_m": 1500,
+    "comfort": 1.3215870818852489,
+    "grip": 0.25370470542971263,
+    "travel_mm": 11.281219058915147
+  },
+  "best_comfort": {
+    "ks_N_per_m": 13000.0,
+    "cs_Ns_per_m": 400.0,
+    "comfort": 0.8432199763590975,
+    "grip": 0.42900197350111535,
+    "travel_mm": 21.846016666182898,
+    "zeta": 0.10127393670836665
+  },
+  "best_grip": {
+    "ks_N_per_m": 21000.0,
+    "cs_Ns_per_m": 2300.0,
+    "comfort": 1.58731335521756,
+    "grip": 0.24126397858217258,
+    "travel_mm": 9.110393565117336,
+    "zeta": 0.45817096691151754
+  },
+  "balanced": {
+    "ks_N_per_m": 13000.0,
+    "cs_Ns_per_m": 1300.0,
+    "comfort": 1.2064956521722539,
+    "grip": 0.26475204118181817,
+    "travel_mm": 12.117931782273963,
+    "zeta": 0.32914029430219166
+  }
+}
