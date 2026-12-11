@@ -73,4 +73,4 @@ tuning_study.py    spring / damper search and figures
 
 ## About
 
-Mechanical engineer working in vibration, CFD, FEA and numerical simulation (Python, MATLAB). I take on dynamics and simulation projects. Contact: *add your Fiverr link here*.
+Mechanical engineer working in vibration, CFD, FEA and numerical simulation (Python, MATLAB). I take on dynamics and simulation projects. Contact: *[Fiver Link](https://www.fiverr.com/sarmadbokhari)*.
